@@ -1,0 +1,50 @@
+[
+  {
+    "policyNumber": "DEMO-1",
+    "name": "Demo Customer 1",
+    "age": 26,
+    "insuranceType": "Health",
+    "plan": "Sample",
+    "premium": 5000,
+    "coverage": 300000,
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "claims": []
+  },
+  {
+    "policyNumber": "DEMO-2",
+    "name": "Demo Customer 2",
+    "age": 27,
+    "insuranceType": "Auto",
+    "plan": "Sample",
+    "premium": 10000,
+    "coverage": 600000,
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "claims": []
+  },
+  {
+    "policyNumber": "DEMO-3",
+    "name": "Demo Customer 3",
+    "age": 28,
+    "insuranceType": "Home",
+    "plan": "Sample",
+    "premium": 15000,
+    "coverage": 900000,
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "claims": []
+  },
+  {
+    "policyNumber": "DEMO-4",
+    "name": "Demo Customer 4",
+    "age": 29,
+    "insuranceType": "Travel",
+    "plan": "Sample",
+    "premium": 20000,
+    "coverage": 1200000,
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "claims": []
+  }
+]
